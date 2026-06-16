@@ -1,0 +1,189 @@
+@import url('https://fonts.googleapis.com/css2?family=Black+Ops+One&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Black Ops One", system-ui;
+    font-weight: 400;
+    font-style: normal;
+}
+
+body{
+    line-height:1.6;
+    color:#7baae6;
+    background-color: rgb(53, 69, 98)
+}
+
+/* Hero Section */
+
+.main{
+    min-height:100vh;
+    background:linear-gradient(
+        rgba(0,0,0,0.6),
+        rgba(0,0,0,0.6)
+    ),
+    url("https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=1600");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+}
+
+.image p{
+    font-size:2rem;
+    margin-bottom:10px;
+}
+
+.image span{
+    color:#00d4ff;
+    font-weight:700;
+}
+
+.image h3{
+    font-size:4rem;
+    text-transform:uppercase;
+    letter-spacing:3px;
+}
+
+/* Work Intro */
+
+.work{
+    background: #ddd;
+}
+
+.wintro{
+    background:#111;
+    padding:50px 20px;
+    text-align:center;
+}
+
+.wintro p{
+    font-size:3rem;
+    color:#fff;
+}
+
+.wintro span{
+    color:#00d4ff;
+    font-size:4rem;
+}
+
+/* Cards */
+
+.wdet{
+    
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+    padding:50px;
+    max-width:1200px;
+    margin:auto;
+}
+
+.workname{
+    background:#fff;
+    color:#4c4470;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+    transition:all 0.3s ease;
+}
+
+.workname:hover{
+    transform:translateY(-10px);
+    box-shadow:0 15px 35px rgba(0,212,255,0.4);
+}
+
+.workname img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+    background:#ddd;
+}
+
+.workname h2{
+    padding:20px 20px 10px;
+    color:#154a90;
+}
+
+.workname p{
+    padding:0 20px 25px;
+}
+
+/* About Section */
+
+.about{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    color:#9389c1;
+}
+
+.cont{
+    background:#515703;
+    padding:60px;
+}
+
+.abtMe{
+    background:#722300;
+    padding:60px;
+}
+
+.about h2{
+    font-size:2.5rem;
+    margin-bottom:20px;
+    color:#bbc7d8;
+}
+
+.about p{
+    margin-bottom:20px;
+}
+
+.about h4{
+    color:#ffd166;
+}
+
+/* Footer */
+
+.footer{
+    background:#000;
+    text-align:center;
+    padding:25px;
+    font-size:1.2rem;
+    letter-spacing:2px;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+    .image p{
+        font-size:1.5rem;
+    }
+
+    .image h3{
+        font-size:2.5rem;
+    }
+
+    .wintro p{
+        font-size:2rem;
+    }
+
+    .wintro span{
+        font-size:2.5rem;
+    }
+
+    .about{
+        grid-template-columns:1fr;
+    }
+
+    .cont,
+    .abtMe{
+        padding:40px 25px;
+    }
+
+    .wdet{
+        padding:30px 20px;
+    }
+}
