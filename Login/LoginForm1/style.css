@@ -1,0 +1,96 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Playwrite+NZ+Basic:wght@100..400&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Playwrite NZ Basic", cursive;
+  line-height: 1.5;
+  min-height: 100vh;
+  background: #56857f;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow-x: hidden;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul, ol {
+  list-style: none;
+}
+
+.container{
+    width: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.loginform{
+    background: rgb(16, 103, 94);
+    padding: 30px;
+    border: 2px solid rgb(177, 236, 239);
+    border-radius: 10px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+.loginform h2{
+    color: aliceblue;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+input{
+    width:100%;
+    padding:12px;
+    margin-bottom:15px;
+    border:1px solid rgb(177, 236, 239);
+    border-radius:5px;
+}
+
+.loginform button{
+    width: 100%;
+    padding: 12px;
+    font-family: "Playwrite NZ Basic", cursive;
+    border: 1px solid rgb(177, 236, 239);
+    border-radius: 5px;
+    background: #56857f;
+    color: white;
+    cursor : pointer;
+}
+
+.loginform button:hover{
+    background: rgb(16, 103, 94);
+}
+
+.loginform p{
+    color: aliceblue;
+    margin-top: 10px;
+    text-align: center;
+}
+
+.loginform p a{
+    color: rgb(214, 245, 238);
+}
+
+@media (max-width: 550px) {
+    .container{
+        width: 350px;
+    }  
+}
